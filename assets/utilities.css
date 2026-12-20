@@ -1,0 +1,81 @@
+.container {
+  width: 100%;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.page-section {
+  padding-top: 2.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  color: var(--primary-color);
+  background: var(--accent-color);
+  cursor: pointer;
+  transition: background-color 0.2s ease-out;
+}
+
+.btn:hover {
+  background: #ffdb80;
+}
+
+.goback {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.info-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.6rem 0;
+  border-bottom: solid 1px var(--border-color-light);
+}
+
+.info-label {
+  color: var(--text-color-muted);
+}
+
+.info-value {
+  font-weight: 500;
+}
+
+.message {
+  width: min(90%, 26rem);
+  margin: auto;
+  padding: 2rem;
+  border: none;
+  border-radius: 1rem;
+  text-align: center;
+}
+
+.message::backdrop {
+  background: rgba(11, 45, 72, 0.7);
+}
+
+.message-text {
+  margin: 0.75rem 0 1.5rem;
+  overflow-wrap: anywhere;
+}

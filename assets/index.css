@@ -1,0 +1,56 @@
+@import './site.css';
+
+#hero {
+  display: flex;
+  align-items: center;
+  min-height: 28rem;
+  padding: 3rem 0;
+  color: var(--text-color-light);
+  background:
+    linear-gradient(rgba(11, 45, 72, 0.8), rgba(11, 45, 72, 0.8)),
+    url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1600&q=70')
+      no-repeat center/cover;
+}
+
+#hero h1 {
+  max-width: 16ch;
+}
+
+#hero p {
+  max-width: 34rem;
+  margin: 1rem 0 1.75rem;
+  font-size: 1.1rem;
+}
+
+#feature-area {
+  color: var(--text-color-light);
+  background: var(--secondary-color);
+}
+
+#feature-area .container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.box ion-icon {
+  font-size: 2rem;
+}
+
+.box h2 {
+  font-size: 1.2rem;
+}
+
+/* MEDIA QUERIES */
+/* min-width: 768px */
+@media (min-width: 768px) {
+  #hero h1 {
+    font-size: 3.2rem;
+  }
+
+  #feature-area .container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

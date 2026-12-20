@@ -1,0 +1,63 @@
+.course-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--background-card);
+  box-shadow: 0 4px 16px rgba(11, 45, 72, 0.12);
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 20 / 13;
+  object-fit: cover;
+}
+
+.card-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.card-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--secondary-color);
+}
+
+.card-text {
+  color: var(--text-color-muted);
+}
+
+.card-cost {
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.card .btn {
+  margin-top: auto;
+}
+
+/* MEDIA QUERIES */
+/* min-width: 768px */
+@media (min-width: 768px) {
+  .course-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .course-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

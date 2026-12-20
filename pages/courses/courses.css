@@ -1,0 +1,5 @@
+@import '../../assets/site.css';
+
+.page-section > section {
+  margin-top: 2.5rem;
+}

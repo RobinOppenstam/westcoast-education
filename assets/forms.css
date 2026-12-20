@@ -1,0 +1,41 @@
+.form-card {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: var(--background-card);
+  box-shadow: 0 4px 16px rgba(11, 45, 72, 0.12);
+}
+
+.form-card h2 {
+  margin-bottom: 1rem;
+}
+
+.form-control {
+  margin-bottom: 1rem;
+  border: none;
+}
+
+.form-control > label,
+.form-control legend {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+
+.form-control input:not([type='checkbox']),
+.form-control textarea {
+  width: 100%;
+  padding: 0.65rem;
+  border: solid 1px var(--border-color);
+  border-radius: 0.5rem;
+  font: inherit;
+  color: inherit;
+  background: var(--background-card);
+}
+
+.form-control textarea {
+  resize: vertical;
+}
+
+.form-card .btn {
+  width: 100%;
+}
