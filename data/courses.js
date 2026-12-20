@@ -3,34 +3,6 @@ import { addToStorage, getListFromStorage } from '../scripts/storage.js';
 const courses = [
   {
     id: 1,
-    title: 'JavaScript Grund',
-    courseNumber: 'WE-101',
-    days: 5,
-    cost: 14900,
-    startDate: '2027-03-08',
-    deliveryForms: ['Klassrum', 'Distans'],
-    isPopular: true,
-    imageUrl:
-      'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&h=520&q=75',
-    description:
-      'Lär dig grunderna i JavaScript. Vi går igenom variabler, funktioner, arrayer och hur du gör en webbsida interaktiv.',
-  },
-  {
-    id: 2,
-    title: 'React för webbutvecklare',
-    courseNumber: 'WE-205',
-    days: 4,
-    cost: 16900,
-    startDate: '2027-04-12',
-    deliveryForms: ['Klassrum', 'Distans'],
-    isPopular: true,
-    imageUrl:
-      'https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=800&h=520&q=75',
-    description:
-      'Bygg moderna gränssnitt med komponenter. Du lär dig state, props och hur du strukturerar en större applikation.',
-  },
-  {
-    id: 3,
     title: 'Modern HTML och CSS',
     courseNumber: 'WE-100',
     days: 3,
@@ -44,21 +16,21 @@ const courses = [
       'Skapa responsiva webbsidor med semantisk HTML, Flexbox och CSS Grid som fungerar i alla skärmstorlekar.',
   },
   {
-    id: 4,
-    title: 'Mobila appar med React Native',
-    courseNumber: 'WE-310',
+    id: 2,
+    title: 'JavaScript Grund',
+    courseNumber: 'WE-101',
     days: 5,
-    cost: 18900,
-    startDate: '2027-05-17',
-    deliveryForms: ['Klassrum'],
+    cost: 14900,
+    startDate: '2027-03-08',
+    deliveryForms: ['Klassrum', 'Distans'],
     isPopular: true,
     imageUrl:
-      'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&h=520&q=75',
+      'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&h=520&q=75',
     description:
-      'Utveckla appar för både iOS och Android med en gemensam kodbas och publicera din första app.',
+      'Lär dig grunderna i JavaScript. Vi går igenom variabler, funktioner, arrayer och hur du gör en webbsida interaktiv.',
   },
   {
-    id: 5,
+    id: 3,
     title: 'Databaser och SQL',
     courseNumber: 'WE-120',
     days: 3,
@@ -72,7 +44,21 @@ const courses = [
       'Designa en databas från grunden och ställ frågor mot den med SQL. Kursen passar dig som är ny inom databaser.',
   },
   {
-    id: 6,
+    id: 4,
+    title: 'React för webbutvecklare',
+    courseNumber: 'WE-205',
+    days: 4,
+    cost: 16900,
+    startDate: '2027-04-12',
+    deliveryForms: ['Klassrum', 'Distans'],
+    isPopular: true,
+    imageUrl:
+      'https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=800&h=520&q=75',
+    description:
+      'Bygg moderna gränssnitt med komponenter. Du lär dig state, props och hur du strukturerar en större applikation.',
+  },
+  {
+    id: 5,
     title: 'UX för utvecklare',
     courseNumber: 'WE-140',
     days: 2,
@@ -86,21 +72,7 @@ const courses = [
       'Skissa, testa och förbättra användarflöden. Du får enkla metoder att använda direkt i dina egna projekt.',
   },
   {
-    id: 7,
-    title: 'Servrar och drift',
-    courseNumber: 'WE-220',
-    days: 4,
-    cost: 15900,
-    startDate: '2027-06-07',
-    deliveryForms: ['Distans'],
-    isPopular: false,
-    imageUrl:
-      'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&h=520&q=75',
-    description:
-      'Publicera, övervaka och felsök webbapplikationer. Vi arbetar med riktiga driftmiljöer under hela kursen.',
-  },
-  {
-    id: 8,
+    id: 6,
     title: 'Säkerhet i webbapplikationer',
     courseNumber: 'WE-230',
     days: 2,
@@ -113,6 +85,34 @@ const courses = [
     description:
       'Förstå de vanligaste säkerhetshålen på webben och hur du skyddar dina användare och deras uppgifter.',
   },
+  {
+    id: 7,
+    title: 'Mobila appar med React Native',
+    courseNumber: 'WE-310',
+    days: 5,
+    cost: 18900,
+    startDate: '2027-05-17',
+    deliveryForms: ['Klassrum'],
+    isPopular: true,
+    imageUrl:
+      'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&h=520&q=75',
+    description:
+      'Utveckla appar för både iOS och Android med en gemensam kodbas och publicera din första app.',
+  },
+  {
+    id: 8,
+    title: 'Servrar och drift',
+    courseNumber: 'WE-220',
+    days: 4,
+    cost: 15900,
+    startDate: '2027-06-07',
+    deliveryForms: ['Distans'],
+    isPopular: false,
+    imageUrl:
+      'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&h=520&q=75',
+    description:
+      'Publicera, övervaka och felsök webbapplikationer. Vi arbetar med riktiga driftmiljöer under hela kursen.',
+  },
 ];
 
 export const listAllCourses = () => {
@@ -122,9 +122,9 @@ export const listAllCourses = () => {
 export const listUpcomingCourses = () => {
   const today = new Date();
 
-  return listAllCourses()
-    .filter((course) => new Date(course.startDate) > today)
-    .sort((a, b) => new Date(a.startDate) - new Date(b.startDate));
+  return listAllCourses().filter(
+    (course) => new Date(course.startDate) > today,
+  );
 };
 
 export const listPopularCourses = () => {
@@ -137,10 +137,11 @@ export const getCourse = (id) => {
 };
 
 export const courseNumberExists = (courseNumber) => {
-  return listAllCourses().some(
+  const course = listAllCourses().find(
     (course) =>
       course.courseNumber.toLowerCase() === courseNumber.toLowerCase(),
   );
+  return course !== undefined;
 };
 
 export const addCourse = (course) => {
