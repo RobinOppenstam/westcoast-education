@@ -1,0 +1,21 @@
+@import '../../assets/site.css';
+
+#forms-area:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+#account-area p {
+  margin: 1rem 0 1.5rem;
+}
+
+/* MEDIA QUERIES */
+/* min-width: 768px */
+@media (min-width: 768px) {
+  #forms-area:not([hidden]) {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+  }
+}
