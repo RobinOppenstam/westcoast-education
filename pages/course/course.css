@@ -1,0 +1,33 @@
+@import '../../assets/site.css';
+
+#details-area {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+#details-area img {
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.description {
+  margin-bottom: 1rem;
+}
+
+.booking-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* MEDIA QUERIES */
+/* min-width: 1024px */
+@media (min-width: 1024px) {
+  #details-area {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+  }
+}

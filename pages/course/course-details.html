@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Information om kursen och bokning via klassrum eller distans."
+    />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./course.css" />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script type="module" src="./course.js"></script>
+    <title>Kursinformation | Westcoast Education</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul class="menu container">
+          <li class="logo">
+            <a href="../../index.html"
+              ><ion-icon name="school-outline" aria-hidden="true"></ion-icon>
+              Westcoast Education</a
+            >
+          </li>
+          <li class="toggle">
+            <input class="menu-btn" type="checkbox" id="menu-btn" />
+            <label class="menu-icon" for="menu-btn"
+              ><span class="visually-hidden">Visa menyn</span
+              ><span class="nav-icon"></span
+            ></label>
+          </li>
+          <li class="menu-item"><a href="../../index.html">Start</a></li>
+          <li class="menu-item">
+            <a href="../../pages/courses/courses.html">Kurser</a>
+          </li>
+          <li class="menu-item">
+            <a href="../../pages/login/login.html">Logga in</a>
+          </li>
+          <li class="menu-item">
+            <a href="../../pages/admin/admin.html">Admin</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="container page-section">
+        <a class="goback" href="../courses/courses.html"
+          ><ion-icon name="arrow-back-outline" aria-hidden="true"></ion-icon>
+          Alla kurser</a
+        >
+        <h1 id="page-title">Kursinformation</h1>
+        <section id="details-area"></section>
+      </div>
+    </main>
+    <footer>
+      <p>Westcoast Education, strax norr om Göteborg</p>
+    </footer>
+  </body>
+</html>
