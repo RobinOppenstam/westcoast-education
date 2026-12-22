@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Fyll i dina uppgifter för att boka kursen."
+    />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./booking.css" />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script type="module" src="./booking.js"></script>
+    <title>Boka kurs | Westcoast Education</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul class="menu container">
+          <li class="logo">
+            <a href="../../index.html"
+              ><ion-icon name="school-outline" aria-hidden="true"></ion-icon>
+              Westcoast Education</a
+            >
+          </li>
+          <li class="toggle">
+            <input class="menu-btn" type="checkbox" id="menu-btn" />
+            <label class="menu-icon" for="menu-btn"
+              ><span class="visually-hidden">Visa menyn</span
+              ><span class="nav-icon"></span
+            ></label>
+          </li>
+          <li class="menu-item"><a href="../../index.html">Start</a></li>
+          <li class="menu-item">
+            <a href="../../pages/courses/courses.html">Kurser</a>
+          </li>
+          <li class="menu-item">
+            <a href="../../pages/login/login.html">Logga in</a>
+          </li>
+          <li class="menu-item">
+            <a href="../../pages/admin/admin.html">Admin</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="container page-section">
+        <a class="goback" href="../courses/courses.html"
+          ><ion-icon name="arrow-back-outline" aria-hidden="true"></ion-icon>
+          Alla kurser</a
+        >
+        <h1>Boka kurs</h1>
+        <div id="booking-area">
+          <section class="form-card">
+            <h2>Din kurs</h2>
+            <div id="booking-summary"></div>
+          </section>
+          <form class="form-card">
+            <h2>Dina uppgifter</h2>
+            <div class="form-control">
+              <label for="customerName">Namn</label
+              ><input
+                type="text"
+                name="customerName"
+                id="customerName"
+                required
+                autocomplete="name"
+              />
+            </div>
+            <div class="form-control">
+              <label for="billingAddress">Faktureringsadress</label
+              ><input
+                type="text"
+                name="billingAddress"
+                id="billingAddress"
+                required
+                autocomplete="street-address"
+              />
+            </div>
+            <div class="form-control">
+              <label for="email">E-postadress</label
+              ><input
+                type="email"
+                name="email"
+                id="email"
+                required
+                autocomplete="email"
+              />
+            </div>
+            <div class="form-control">
+              <label for="phone">Mobilnummer</label
+              ><input
+                type="tel"
+                name="phone"
+                id="phone"
+                required
+                autocomplete="tel"
+              />
+            </div>
+            <button class="btn" type="submit">Boka kursen</button>
+          </form>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p>Westcoast Education, strax norr om Göteborg</p>
+    </footer>
+  </body>
+</html>

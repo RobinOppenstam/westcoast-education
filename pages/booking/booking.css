@@ -1,0 +1,17 @@
+@import '../../assets/site.css';
+
+#booking-area {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* MEDIA QUERIES */
+/* min-width: 768px */
+@media (min-width: 768px) {
+  #booking-area {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+  }
+}
