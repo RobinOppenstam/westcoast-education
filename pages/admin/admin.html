@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Lägg till kurser och se bokningar." />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./admin.css" />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script type="module" src="./admin.js"></script>
+    <title>Admin | Westcoast Education</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul class="menu container">
+          <li class="logo">
+            <a href="../../index.html"
+              ><ion-icon name="school-outline"></ion-icon> Westcoast
+              Education</a
+            >
+          </li>
+          <li class="toggle">
+            <input class="menu-btn" type="checkbox" id="menu-btn" />
+            <label class="menu-icon" for="menu-btn"
+              ><span class="visually-hidden">Visa menyn</span
+              ><span class="nav-icon"></span
+            ></label>
+          </li>
+          <li class="menu-item"><a href="../../index.html">Start</a></li>
+          <li class="menu-item">
+            <a href="../../pages/courses/courses.html">Kurser</a>
+          </li>
+          <li class="menu-item">
+            <a href="../../pages/login/login.html">Logga in</a>
+          </li>
+          <li class="menu-item">
+            <a class="active" href="../../pages/admin/admin.html">Admin</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="container page-section">
+        <h1>Administration</h1>
+        <div id="admin-area">
+          <form class="form-card">
+            <h2>Lägg till kurs</h2>
+            <div class="form-control">
+              <label for="title">Kurstitel</label
+              ><input type="text" name="title" id="title" required />
+            </div>
+            <div class="form-control">
+              <label for="courseNumber">Kursnummer</label
+              ><input
+                type="text"
+                name="courseNumber"
+                id="courseNumber"
+                required
+              />
+            </div>
+            <div class="form-control">
+              <label for="days">Antal dagar</label
+              ><input type="number" name="days" id="days" required min="1" />
+            </div>
+            <div class="form-control">
+              <label for="cost">Kostnad i kronor</label
+              ><input type="number" name="cost" id="cost" required min="0" />
+            </div>
+            <div class="form-control">
+              <label for="startDate">Startdatum</label
+              ><input type="date" name="startDate" id="startDate" required />
+            </div>
+            <fieldset class="form-control">
+              <legend>Genomförs som</legend>
+              <label
+                ><input type="checkbox" name="deliveryForms" value="Klassrum" />
+                Klassrum</label
+              >
+              <label
+                ><input type="checkbox" name="deliveryForms" value="Distans" />
+                Distans</label
+              >
+            </fieldset>
+            <div class="form-control">
+              <label for="description">Beskrivning</label
+              ><textarea
+                name="description"
+                id="description"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+            <button class="btn" type="submit">Spara kursen</button>
+          </form>
+          <section>
+            <h2>Bokningar per kurs</h2>
+            <div id="bookings-area"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p>Westcoast Education, strax norr om Göteborg</p>
+    </footer>
+  </body>
+</html>
